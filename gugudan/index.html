@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌟 두근두근 구구단 대모험 🌟</title>
+    <!-- 귀여운 폰트 적용 (Jua) -->
+    <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- 시작 화면 -->
+        <div id="start-screen" class="screen active">
+            <h1 class="title bounce">🌟 우주 최강<br>구구단 대모험 🌟</h1>
+            <p class="subtitle">신나게 구구단을 맞춰보자!</p>
+            <button id="start-btn" class="huge-btn pulse">모험 시작하기! 🚀</button>
+            <div class="character bounce-delay">🐯</div>
+        </div>
+
+        <!-- 게임 화면 -->
+        <div id="game-screen" class="screen">
+            <div class="header">
+                <div class="score-board">
+                    <span>⭐ 점수: </span>
+                    <span id="score">0</span>
+                </div>
+                <div class="combo-board">
+                    <span id="combo">0 🔥</span>
+                </div>
+            </div>
+
+            <div class="question-container">
+                <div id="question" class="question">2 x 3 = ?</div>
+            </div>
+
+            <div class="options-container" id="options">
+                <!-- 옵션 버튼들은 JS로 생성됨 -->
+            </div>
+            
+            <div class="character-game wobble">🦊</div>
+        </div>
+    </div>
+    
+    <!-- 정답 시 빵 터지는 폭죽 이펙트용 라이브러리 -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
